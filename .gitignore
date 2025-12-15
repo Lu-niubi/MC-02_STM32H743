@@ -1,0 +1,8 @@
+# Ignore build folder
+build/
+
+# Ignore .cache folder
+.cache/
+
+# Ignore H7.code-workspace file
+H7.code-workspace
