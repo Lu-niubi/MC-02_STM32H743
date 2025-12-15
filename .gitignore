@@ -6,3 +6,6 @@ build/
 
 # Ignore H7.code-workspace file
 H7.code-workspace
+
+# Ignore .vscode
+.vscode/
